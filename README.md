@@ -1,6 +1,6 @@
 # ⭐ 我的 GitHub Star 收藏
 
-> 142 个仓库 · 每 6 小时自动同步 · 最后更新：2026-12-18 21:31
+> 142 个仓库 · 每 6 小时自动同步 · 最后更新：2026-12-19 03:39
 > 
 > 想手动指定分类？编辑 [`overrides.json`](overrides.json) 即可覆盖自动分类。
 
@@ -10,17 +10,17 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,697 | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos ... | 2026-05-29 |
-| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 64,668 | 1 min voice data can also be used to train a good TTS model!... | 2026-05-26 |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59,255 | Teach your agent to use Obsidian and open formats including ... | 2026-04-04 |
-| [imputnet/cobalt](https://github.com/imputnet/cobalt) | 48,046 | best way to save what you love | 2026-11-24 |
-| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 30,289 | Let's use AI to Earn! | 2026-05-10 |
-| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 25,192 | Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。 | 2026-03-23 |
-| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | 17,614 | 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili | 2026-05-02 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,722 | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos ... | 2026-05-29 |
+| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 64,669 | 1 min voice data can also be used to train a good TTS model!... | 2026-05-26 |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59,272 | Teach your agent to use Obsidian and open formats including ... | 2026-04-04 |
+| [imputnet/cobalt](https://github.com/imputnet/cobalt) | 48,047 | best way to save what you love | 2026-11-24 |
+| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 30,338 | Let's use AI to Earn! | 2026-05-10 |
+| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 25,191 | Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。 | 2026-03-23 |
+| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | 17,618 | 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili | 2026-05-02 |
 | [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | 13,249 | 一款在线的 微信公众号文章批量下载 工具，支持导出阅读量与评论数据，无需搭建任何环境，可通过 在线网站 使用，支持 do... | 2026-04-13 |
-| [3441293738/creatorhub](https://github.com/3441293738/creatorhub) | 5,338 | 本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 ... | 2026-11-24 |
+| [3441293738/creatorhub](https://github.com/3441293738/creatorhub) | 5,342 | 本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 ... | 2026-11-24 |
 | [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | 3,849 | 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器... | 2026-03-23 |
-| [Rion-Wu-tech/wechat-intelligence-hub](https://github.com/Rion-Wu-tech/wechat-intelligence-hub) | 2,928 | Local-first WeChat intelligence system with a read-only CLI,... | 2026-09-05 |
+| [Rion-Wu-tech/wechat-intelligence-hub](https://github.com/Rion-Wu-tech/wechat-intelligence-hub) | 2,929 | Local-first WeChat intelligence system with a read-only CLI,... | 2026-09-05 |
 | [tianyaxiang/neurapress](https://github.com/tianyaxiang/neurapress) | 1,837 | NeuraPress 是一个现代化的 Markdown 编辑器，专注于提供优质的微信公众号排版体验。响应式设计，支持移动... | 2026-04-14 |
 | [wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill) | 882 | Claude Code skill for publishing Markdown articles to X (Twi... | 2026-04-14 |
 
@@ -28,13 +28,13 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 142,440 | A collection of DESIGN.md files analysis by popular brand de... | 2026-05-14 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128,119 | The design vocabulary for your coding agent. Steer with poli... | 2026-07-09 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,718 | The 1st Collaborative AI Design Agent Workspace. Local-first... | 2026-04-30 |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 85,503 | AI turns documents or topics into real, native PowerPoint de... | 2026-07-21 |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,735 | Create beautiful slides on the web using a coding agent's fr... | 2026-04-02 |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,521 | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App... | 2026-04-22 |
-| [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) | 26,583 | 💅🏻 ⚒ A collection of awesome design systems | 2026-04-17 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 142,532 | A collection of DESIGN.md files analysis by popular brand de... | 2026-05-14 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128,184 | The design vocabulary for your coding agent. Steer with poli... | 2026-07-09 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,738 | The 1st Collaborative AI Design Agent Workspace. Local-first... | 2026-04-30 |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 85,519 | AI turns documents or topics into real, native PowerPoint de... | 2026-07-21 |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,743 | Create beautiful slides on the web using a coding agent's fr... | 2026-04-02 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,531 | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App... | 2026-04-22 |
+| [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) | 26,585 | 💅🏻 ⚒ A collection of awesome design systems | 2026-04-17 |
 | [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) | 8,359 | Open-source Claude Design alternative. One-click import your... | 2026-04-27 |
 | [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | 7,772 | Generate beautiful dark-themed system architecture diagrams ... | 2026-04-15 |
 | [andyhuo520/html-ppt-designer](https://github.com/andyhuo520/html-ppt-designer) | 122 | HTML PPT Designer v5.2 - 智能演示文稿设计器，将任何内容转化为精致的 HTML 演示文稿 | 2026-04-03 |
@@ -43,25 +43,25 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 129,795 | VoiceStudio is the open-source, fully-local ElevenLabs alter... | 2026-05-20 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 110,100 | Open-source AI video editor: edit your own footage, or creat... | 2026-04-17 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 89,496 | Create and edit videos with AI agents. OpenMontage is an ope... | 2026-09-26 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80,232 | 🎥      Make videos programmatically with React | 2026-04-09 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 63,147 | The open-source AI voice studio. Clone, dictate, create. | 2026-05-20 |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 44,286 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati... | 2026-05-28 |
-| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,566 | Create polished demo videos without editing skills. Mac/Wind... | 2026-05-26 |
-| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 34,222 | SOTA Open Source TTS | 2026-05-28 |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33,242 | Clone any viral video with AI agents. Not just a script, the... | 2026-09-26 |
-| [browser-use/video-use](https://github.com/browser-use/video-use) | 32,525 | Edit videos with coding agents | 2026-04-27 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 27,607 | Faster Whisper transcription with CTranslate2 | 2026-04-28 |
-| [index-tts/index-tts](https://github.com/index-tts/index-tts) | 25,599 | An Industrial-Level Controllable and Efficient Zero-Shot Tex... | 2026-05-28 |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 24,803 | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视... | 2026-07-28 |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 24,506 | AutoClip｜The open-source OpusClip alternative — local-first ... | 2026-04-15 |
-| [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) | 18,515 | 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama... | 2026-07-08 |
-| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 17,967 | A growing collection of viral videos made with Claude Opus 5... | 2026-09-30 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 129,907 | VoiceStudio is the open-source, fully-local ElevenLabs alter... | 2026-05-20 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 110,201 | Open-source AI video editor: edit your own footage, or creat... | 2026-04-17 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 89,541 | Create and edit videos with AI agents. OpenMontage is an ope... | 2026-09-26 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80,262 | 🎥      Make videos programmatically with React | 2026-04-09 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 63,158 | The open-source AI voice studio. Clone, dictate, create. | 2026-05-20 |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 44,296 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati... | 2026-05-28 |
+| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,578 | Create polished demo videos without editing skills. Mac/Wind... | 2026-05-26 |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 34,220 | SOTA Open Source TTS | 2026-05-28 |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33,099 | Clone any viral video with AI agents. Not just a script, the... | 2026-09-26 |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | 32,528 | Edit videos with coding agents | 2026-04-27 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 27,606 | Faster Whisper transcription with CTranslate2 | 2026-04-28 |
+| [index-tts/index-tts](https://github.com/index-tts/index-tts) | 25,601 | An Industrial-Level Controllable and Efficient Zero-Shot Tex... | 2026-05-28 |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 24,812 | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视... | 2026-07-28 |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 24,518 | AutoClip｜The open-source OpusClip alternative — local-first ... | 2026-04-15 |
+| [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) | 18,518 | 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama... | 2026-07-08 |
+| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 17,980 | A growing collection of viral videos made with Claude Opus 5... | 2026-09-30 |
 | [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro) | 13,560 | Gradio WebUI for creators and developers, featuring key TTS ... | 2026-05-05 |
-| [Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish) | 7,710 | 开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI sh... | 2026-07-28 |
-| [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api) | 2,413 | 把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与... | 2026-11-19 |
+| [Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish) | 7,714 | 开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI sh... | 2026-07-28 |
+| [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api) | 2,423 | 把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与... | 2026-11-19 |
 | [HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent) | 2,250 | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Vi... | 2026-07-03 |
 | [x007xyz/flycut-caption](https://github.com/x007xyz/flycut-caption) | 1,788 | A complete video subtitle editing React component with AI-po... | 2026-04-27 |
 | [athemeroy/awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | 1,132 | Source-linked Claude 5.5 video workflows: Opus and Sonnet de... | 2026-09-30 |
@@ -72,42 +72,42 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 162,442 | Turn any codebase, with its docs, SQL schemas, configs, and ... | 2026-04-07 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85,402 | Transforms complex documents like PDFs and Office docs into ... | 2026-04-07 |
-| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,429 | Open source repository of plugins primarily intended for kno... | 2026-10-09 |
-| [tobi/qmd](https://github.com/tobi/qmd) | 32,135 | mini cli search engine for your docs, knowledge bases, meeti... | 2026-04-17 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 162,501 | Turn any codebase, with its docs, SQL schemas, configs, and ... | 2026-04-07 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85,409 | Transforms complex documents like PDFs and Office docs into ... | 2026-04-07 |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,440 | Open source repository of plugins primarily intended for kno... | 2026-10-09 |
+| [tobi/qmd](https://github.com/tobi/qmd) | 32,133 | mini cli search engine for your docs, knowledge bases, meeti... | 2026-04-17 |
 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,475 | PDF Parser for AI-ready data. Open-source. | 2026-04-22 |
-| [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) | 20,719 | Desktop app to manage markdown knowledge bases | 2026-05-07 |
-| [YishenTu/claudian](https://github.com/YishenTu/claudian) | 16,323 | An Obsidian plugin that embeds Claude Code, Codex and other ... | 2026-04-04 |
+| [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) | 20,720 | Desktop app to manage markdown knowledge bases | 2026-05-07 |
+| [YishenTu/claudian](https://github.com/YishenTu/claudian) | 16,325 | An Obsidian plugin that embeds Claude Code, Codex and other ... | 2026-04-04 |
 | [windingwind/zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | 12,463 | Translate PDF, EPub, webpage, metadata, annotations, notes t... | 2026-04-21 |
-| [guaguastandup/zotero-pdf2zh](https://github.com/guaguastandup/zotero-pdf2zh) | 8,939 | PDF2zh for Zotero \| Zotero PDF多语言翻译插件 | 2026-04-22 |
+| [guaguastandup/zotero-pdf2zh](https://github.com/guaguastandup/zotero-pdf2zh) | 8,940 | PDF2zh for Zotero \| Zotero PDF多语言翻译插件 | 2026-04-22 |
 | [windingwind/zotero-better-notes](https://github.com/windingwind/zotero-better-notes) | 8,542 | Everything about note management. All in Zotero. | 2026-04-21 |
-| [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) | 5,611 | A self-organizing Obsidian vault that gives AI coding agents... | 2026-05-07 |
+| [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) | 5,613 | A self-organizing Obsidian vault that gives AI coding agents... | 2026-05-07 |
 
 ## 🔧 开发工具
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [morluto/rea](https://github.com/morluto/rea) | 503,900 | Reverse engineer anything, Reimagine everything. RE anything... | 2026-10-09 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,694 | The agent harness performance optimization system. Skills, i... | 2026-03-27 |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 109,856 | 🕷️ The BEST Web Scraping framework that handles everything f... | 2026-05-02 |
-| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 71,889 | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontin... | 2026-06-28 |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,919 | Chrome DevTools for coding agents | 2026-04-06 |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,925 | Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Mu... | 2026-04-11 |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43,223 | The fastest, cheapest, most efficient open-source agent harn... | 2026-05-22 |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,274 | Open-source Rust coding agent for terminal, web, and desktop... | 2026-05-06 |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,928 | A reliable coding agent for complex software engineering tas... | 2026-05-27 |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,611 | Make Any Website your CLI & automate your logged-in Chrome f... | 2026-03-30 |
-| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | 29,087 | 🔥 Clone and recreate any website as a modern React app in se... | 2026-04-16 |
+| [morluto/rea](https://github.com/morluto/rea) | 504,061 | Reverse engineer anything, Reimagine everything. RE anything... | 2026-10-09 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,747 | The agent harness performance optimization system. Skills, i... | 2026-03-27 |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 109,879 | 🕷️ The BEST Web Scraping framework that handles everything f... | 2026-05-02 |
+| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 71,884 | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontin... | 2026-06-28 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,937 | Chrome DevTools for coding agents | 2026-04-06 |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,941 | Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Mu... | 2026-04-11 |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43,225 | The fastest, cheapest, most efficient open-source agent harn... | 2026-05-22 |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,277 | Open-source Rust coding agent for terminal, web, and desktop... | 2026-05-06 |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,927 | A reliable coding agent for complex software engineering tas... | 2026-05-27 |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,614 | Make Any Website your CLI & automate your logged-in Chrome f... | 2026-03-30 |
+| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | 29,084 | 🔥 Clone and recreate any website as a modern React app in se... | 2026-04-16 |
 | [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17,329 | A collection of projects showcasing RAG, agents, workflows, ... | 2026-10-08 |
-| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,235 | Use ChatGPT Web (including Pro) as a native model in Codex —... | 2026-10-10 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 16,053 | 📡 Your own AI-powered news radar. Generates daily briefings ... | 2026-05-05 |
-| [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) | 12,324 | 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。 | 2026-09-29 |
+| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,240 | Use ChatGPT Web (including Pro) as a native model in Codex —... | 2026-10-10 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 16,052 | 📡 Your own AI-powered news radar. Generates daily briefings ... | 2026-05-05 |
+| [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) | 12,330 | 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。 | 2026-09-29 |
 | [epiral/bb-browser](https://github.com/epiral/bb-browser) | 6,264 | Your browser is the API. CLI + MCP server for AI agents to c... | 2026-03-26 |
-| [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,544 | Practical Agent Skills suite for Claude Code, Codex, and Ant... | 2026-09-30 |
+| [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,545 | Practical Agent Skills suite for Claude Code, Codex, and Ant... | 2026-09-30 |
 | [Martian-Engineering/lossless-claw](https://github.com/Martian-Engineering/lossless-claw) | 4,931 | Lossless Claw — LCM (Lossless Context Management) plugin for... | 2026-03-19 |
 | [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) | 4,887 | This is a WebUI interface based on CLI-Proxy-API, designed t... | 2026-06-17 |
-| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 4,116 | Open-source voice-and-screen agent. Say it, your Mac does it... | 2026-05-26 |
+| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 4,137 | Open-source voice-and-screen agent. Say it, your Mac does it... | 2026-05-26 |
 | [joeseesun/qiaomu-opencli-skills](https://github.com/joeseesun/qiaomu-opencli-skills) | 999 | Use opencli CLI to interact with social/content websites (Bi... | 2026-03-23 |
 | [BruceLanLan/ghostty-config](https://github.com/BruceLanLan/ghostty-config) | 482 | 我的Ghostty终极配置 - Claude最佳伴侣（零报错版） | 2026-04-07 |
 
@@ -115,9 +115,9 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [byoungd/up](https://github.com/byoungd/up) | 71,549 | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 | 2026-04-27 |
-| [easychen/opc-methodology](https://github.com/easychen/opc-methodology) | 17,195 | 《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。 | 2026-03-23 |
-| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | 10,395 | 🚀 World's largest GPT Image 2 prompt library, updated daily ... | 2026-04-27 |
+| [byoungd/up](https://github.com/byoungd/up) | 71,551 | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 | 2026-04-27 |
+| [easychen/opc-methodology](https://github.com/easychen/opc-methodology) | 17,197 | 《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。 | 2026-03-23 |
+| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | 10,397 | 🚀 World's largest GPT Image 2 prompt library, updated daily ... | 2026-04-27 |
 | [serenakeyitan/awesome-notebookLM-prompts](https://github.com/serenakeyitan/awesome-notebookLM-prompts) | 4,864 | A curated collection of the strongest NotebookLM slide promp... | 2026-04-03 |
 | [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 2,300 | 🎬 2000+ curated Seedance 2.0 video generation prompts — cine... | 2026-05-17 |
 
@@ -125,33 +125,33 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,412 | The AI that really does things. Any OS. Any Platform. The lo... | 2026-03-27 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 351,951 | Skills for Real Engineers. Straight from my .agents director... | 2026-05-03 |
-| [obra/superpowers](https://github.com/obra/superpowers) | 340,391 | An agentic skills framework & software development methodolo... | 2026-03-26 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,230 | The agent that grows with you | 2026-04-06 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 241,905 | A single CLAUDE.md file to improve Claude Code behavior, der... | 2026-04-15 |
-| [anthropics/skills](https://github.com/anthropics/skills) | 209,435 | Public repository for Agent Skills | 2026-11-26 |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,320 | An agent-managed museum exhibit, built in Rust with Gajae-Co... | 2026-03-31 |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 176,818 | A complete AI agency at your fingertips - From frontend wiza... | 2026-03-13 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 162,382 | A cross-platform desktop All-in-One assistant for Claude Cod... | 2026-04-25 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 144,848 | Ship agent-written code you can trust: review, QA, a destruc... | 2026-03-23 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 123,342 | Persistent Context Across Sessions for Every Agent –  Captur... | 2026-04-03 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,933 | Give your AI agent eyes to see the entire internet. Read & s... | 2026-03-26 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 85,630 | The #1 agentic social search engine. AI agent skill that res... | 2026-03-29 |
-| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 54,314 | The awesome collection of OpenClaw skills. 5,400+ skills fil... | 2026-03-23 |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 43,634 | Turn Claude Code into a full game dev studio — 49 AI agents,... | 2026-03-24 |
-| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 36,758 | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级... | 2026-05-06 |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 34,510 | Garry's Opinionated OpenClaw/Hermes Agent Brain | 2026-04-17 |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,807 | An enhanced tool for CodexApp, striving to make Codex better... | 2026-06-02 |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,620 | A community collection of OpenClaw use cases for making life... | 2026-03-27 |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 30,856 | A toolbox of film styles made in code for Claude Code: 99 re... | 2026-09-30 |
-| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28,515 |  | 2026-03-23 |
-| [slopus/happy](https://github.com/slopus/happy) | 25,114 | Orchestrate Claude, Codex and Grok in one app. Open-source (... | 2026-04-14 |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 24,218 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-a... | 2026-04-12 |
-| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,821 | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工... | 2026-03-17 |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 20,128 | Official AI skills for GSAP. These skills teach AI coding ag... | 2026-05-24 |
-| [tanweai/pua](https://github.com/tanweai/pua) | 20,016 | 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent... | 2026-04-03 |
-| [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | 15,595 | Codex Dream Skin | 2026-07-17 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,418 | The AI that really does things. Any OS. Any Platform. The lo... | 2026-03-27 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 352,155 | Skills for Real Engineers. Straight from my .agents director... | 2026-05-03 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 340,497 | An agentic skills framework & software development methodolo... | 2026-03-26 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,314 | The agent that grows with you | 2026-04-06 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 241,923 | A single CLAUDE.md file to improve Claude Code behavior, der... | 2026-04-15 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 209,560 | Public repository for Agent Skills | 2026-11-26 |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,314 | An agent-managed museum exhibit, built in Rust with Gajae-Co... | 2026-03-31 |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 176,848 | A complete AI agency at your fingertips - From frontend wiza... | 2026-03-13 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 162,416 | A cross-platform desktop All-in-One assistant for Claude Cod... | 2026-04-25 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 144,880 | Ship agent-written code you can trust: review, QA, a destruc... | 2026-03-23 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 123,368 | Persistent Context Across Sessions for Every Agent –  Captur... | 2026-04-03 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,980 | Give your AI agent eyes to see the entire internet. Read & s... | 2026-03-26 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 85,697 | The #1 agentic social search engine. AI agent skill that res... | 2026-03-29 |
+| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 54,323 | The awesome collection of OpenClaw skills. 5,400+ skills fil... | 2026-03-23 |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 43,666 | Turn Claude Code into a full game dev studio — 49 AI agents,... | 2026-03-24 |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 36,763 | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级... | 2026-05-06 |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 34,517 | Garry's Opinionated OpenClaw/Hermes Agent Brain | 2026-04-17 |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,811 | An enhanced tool for CodexApp, striving to make Codex better... | 2026-06-02 |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,619 | A community collection of OpenClaw use cases for making life... | 2026-03-27 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 30,889 | A toolbox of film styles made in code for Claude Code: 99 re... | 2026-09-30 |
+| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28,514 |  | 2026-03-23 |
+| [slopus/happy](https://github.com/slopus/happy) | 25,119 | Orchestrate Claude, Codex and Grok in one app. Open-source (... | 2026-04-14 |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 24,228 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-a... | 2026-04-12 |
+| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,825 | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工... | 2026-03-17 |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 20,138 | Official AI skills for GSAP. These skills teach AI coding ag... | 2026-05-24 |
+| [tanweai/pua](https://github.com/tanweai/pua) | 20,013 | 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent... | 2026-04-03 |
+| [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | 15,596 | Codex Dream Skin | 2026-07-17 |
 | [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | 14,020 |  | 2026-04-16 |
 | [slavingia/skills](https://github.com/slavingia/skills) | 11,362 | Based on The Minimalist Entrepreneur by Sahil Lavingia | 2026-03-29 |
 | [eze-is/web-access](https://github.com/eze-is/web-access) | 9,564 | 给你的本机 Agent（如 Claude Code、Grok Bot 等）装上完整联网能力的 Skill：三层通道调度 ... | 2026-04-03 |
@@ -171,15 +171,15 @@
 
 | 仓库 | ⭐ | 说明 | 收藏时间 |
 |------|-----|------|----------|
-| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 203,799 | Open-source Windows and Office activator featuring HWID, Oho... | 2026-05-22 |
-| [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) | 28,041 | A list of developer portfolios for your inspiration | 2026-12-03 |
-| [newsnext/newsnow](https://github.com/newsnext/newsnow) | 22,759 | Elegant reading of real-time and hottest news | 2026-04-15 |
-| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,743 | 🐸 Read Frog - Open-source AI language learning & flashcards,... | 2026-05-10 |
+| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 203,820 | Open-source Windows and Office activator featuring HWID, Oho... | 2026-05-22 |
+| [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) | 28,038 | A list of developer portfolios for your inspiration | 2026-12-03 |
+| [newsnext/newsnow](https://github.com/newsnext/newsnow) | 22,757 | Elegant reading of real-time and hottest news | 2026-04-15 |
+| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,744 | 🐸 Read Frog - Open-source AI language learning & flashcards,... | 2026-05-10 |
 | [TeamWiseFlow/xiaobei](https://github.com/TeamWiseFlow/xiaobei) | 8,835 | 为OPC/中小微企业量身打造的自媒体获客智能体 | 2026-09-25 |
-| [farzaa/clicky](https://github.com/farzaa/clicky) | 8,180 | The open-source project HeyClicky grew out of. The official ... | 2026-04-09 |
-| [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4,611 | Feature-packed native macOS screenshot & recording tool: ann... | 2026-05-06 |
-| [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) | 3,769 | An open-source native macOS screenshot and screen recording ... | 2026-05-08 |
-| [GuDong2003/xianyu-auto-reply-fix](https://github.com/GuDong2003/xianyu-auto-reply-fix) | 3,209 | 闲鱼智能客服系统，支持多账号管理、AI自动回复、自动发货确认、多渠道消息通知，提供完整的 Web 管理后台 | 2026-07-17 |
+| [farzaa/clicky](https://github.com/farzaa/clicky) | 8,181 | The open-source project HeyClicky grew out of. The official ... | 2026-04-09 |
+| [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4,614 | Feature-packed native macOS screenshot & recording tool: ann... | 2026-05-06 |
+| [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) | 3,770 | An open-source native macOS screenshot and screen recording ... | 2026-05-08 |
+| [GuDong2003/xianyu-auto-reply-fix](https://github.com/GuDong2003/xianyu-auto-reply-fix) | 3,212 | 闲鱼智能客服系统，支持多账号管理、AI自动回复、自动发货确认、多渠道消息通知，提供完整的 Web 管理后台 | 2026-07-17 |
 | [wxtsky/CodeIsland](https://github.com/wxtsky/CodeIsland) | 2,645 | Real-time AI coding agent status panel in your MacBook notch... | 2026-04-07 |
 | [Mxucc/xianyu-super-butler](https://github.com/Mxucc/xianyu-super-butler) | 2,469 | 闲鱼超级管家是在 xianyu-auto-reply 基础上的二次开发版本，保留了原项目的所有核心功能，并对前端 UI ... | 2026-07-01 |
 | [dujiao-next/dujiao-next](https://github.com/dujiao-next/dujiao-next) | 2,099 | Dujiao-Next | 2026-09-03 |
